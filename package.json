@@ -1,0 +1,29 @@
+{
+  "name": "streamvault",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Free, open-source Netflix-like media center with an add-on system",
+  "scripts": {
+    "dev": "electron-vite dev",
+    "build": "electron-vite build",
+    "preview": "electron-vite preview",
+    "dist": "pnpm run build && electron-builder",
+    "test": "vitest run --reporter=verbose",
+    "test:e2e": "playwright test",
+    "mobile:sync": "cd packages/mobile && npx cap sync android",
+    "mobile:open": "cd packages/mobile && npx cap open android",
+    "lint": "eslint . --ext .ts,.tsx",
+    "typecheck": "tsc -b packages/core packages/main packages/renderer"
+  },
+  "workspaces": [
+    "packages/*"
+  ],
+  "devDependencies": {
+    "@typescript-eslint/eslint-plugin": "^8.0.0",
+    "@typescript-eslint/parser": "^8.0.0",
+    "eslint": "^9.0.0",
+    "prettier": "^3.0.0",
+    "typescript": "^5.5.0",
+    "vitest": "^2.0.0"
+  }
+}
