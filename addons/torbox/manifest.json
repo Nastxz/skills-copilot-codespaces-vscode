@@ -1,0 +1,31 @@
+{
+  "id": "com.streamvault.torbox",
+  "name": "TorBox",
+  "version": "1.0.0",
+  "description": "Stream torrents through the TorBox cloud service — no local downloading, no P2P traffic, works on Fire TV Stick. Requires a TorBox account (free tier available at torbox.app).",
+  "author": "StreamVault",
+  "homepage": "https://torbox.app",
+  "capabilities": ["catalog", "stream", "search"],
+  "permissions": ["network"],
+  "config": [
+    {
+      "key": "apiKey",
+      "label": "TorBox API Key (Settings → API → Create API Key)",
+      "type": "password",
+      "required": true
+    },
+    {
+      "key": "preferCached",
+      "label": "Only return cached torrents for instant playback",
+      "type": "boolean",
+      "defaultValue": true
+    },
+    {
+      "key": "minSeeders",
+      "label": "Minimum seeders for search results",
+      "type": "text",
+      "defaultValue": "5"
+    }
+  ],
+  "minAppVersion": "1.0.0"
+}

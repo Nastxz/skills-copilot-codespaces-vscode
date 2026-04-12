@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --sv-nav-height: 68px;
+  --sv-card-width: 180px;
+  --sv-card-height: 270px;
+  --sv-card-width-tv: 240px;
+  --sv-card-height-tv: 360px;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  background-color: #141414;
+  color: #ffffff;
+  font-family: 'Netflix Sans', 'Helvetica Neue', Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Hide horizontal scrollbars on carousels but allow scrolling via drag/touch */
+.scrollbar-hide {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+/* TV mode focus ring — visible only when .tv-mode is applied to <html> */
+.tv-mode *:focus {
+  outline: none;
+}
+.tv-mode [data-focused='true'] {
+  box-shadow: 0 0 0 4px #ffffff;
+  transform: scale(1.08);
+  transition:
+    transform 0.15s ease-out,
+    box-shadow 0.15s ease-out;
+}
+
+/* Video.js theme overrides to match the Netflix look */
+.video-js .vjs-big-play-button {
+  background-color: rgba(229, 9, 20, 0.9);
+  border: none;
+  border-radius: 50%;
+}

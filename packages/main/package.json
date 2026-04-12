@@ -1,0 +1,22 @@
+{
+  "name": "@streamvault/main",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "./dist/index.js",
+  "dependencies": {
+    "@fastify/cors": "^10.0.0",
+    "@streamvault/core": "workspace:*",
+    "ajv": "^8.17.1",
+    "better-sqlite3": "^9.6.0",
+    "electron-updater": "^6.3.0",
+    "fastify": "^5.0.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.11",
+    "@types/node": "^22.0.0",
+    "electron": "^32.0.0",
+    "typescript": "^5.5.0",
+    "vitest": "^2.0.0"
+  }
+}

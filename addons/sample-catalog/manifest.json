@@ -1,0 +1,11 @@
+{
+  "id": "com.streamvault.sample",
+  "name": "Sample Catalog",
+  "version": "1.0.0",
+  "description": "Demo catalog with public-domain classics from the Internet Archive. Useful for testing playback without configuring any credentials.",
+  "author": "StreamVault",
+  "capabilities": ["catalog", "stream", "search"],
+  "permissions": [],
+  "config": [],
+  "minAppVersion": "1.0.0"
+}

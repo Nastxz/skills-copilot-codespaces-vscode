@@ -1,0 +1,19 @@
+{
+  "id": "com.streamvault.youtube",
+  "name": "YouTube",
+  "version": "1.0.0",
+  "description": "Browse and stream YouTube videos via yt-dlp. Requires yt-dlp to be installed on the host system.",
+  "author": "StreamVault",
+  "homepage": "https://github.com/streamvault/addons",
+  "capabilities": ["catalog", "stream", "search"],
+  "permissions": ["network", "shell"],
+  "config": [
+    {
+      "key": "featuredChannels",
+      "label": "Featured channel IDs (comma-separated)",
+      "type": "text",
+      "defaultValue": "UCVHFbw7woebKtX3KAF5GHqA,UC6nSFpj9HTCZ5t-N3Rm3-HA"
+    }
+  ],
+  "minAppVersion": "1.0.0"
+}
